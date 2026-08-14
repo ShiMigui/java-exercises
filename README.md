@@ -1,7 +1,11 @@
 # Java Exercises
 
+> **⚠️ Repositório consolidado:** este repositório é a junção de vários repositórios individuais de exercícios de Java
+> (`curso-java-completo`, `atividade-poo`, `product-cli-crud`, `demo-dao-jdbc`, `javafx-workshop`,
+> `javafx-seller`, `java-web-workshop`, `java-web-user-orders`). Os repositórios originais foram mantidos
+> como referência e agora apontam para cá.
+
 Coleção de exercícios e projetos de estudo em Java, organizada por tópico.
-Todos os projetos foram consolidados aqui a partir de repositórios individuais.
 
 ## Estrutura
 
