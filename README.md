@@ -22,6 +22,6 @@ Coleção de exercícios e projetos de estudo em Java, organizada por tópico.
 - Cada seção possui seu próprio `README.md` com instruções de execução.
 - Projetos Maven/Gradle podem ser executados via `./mvnw` ou `gradlew` (não incluídos) — use uma IDE como Eclipse/IntelliJ ou instale o Maven localmente.
 
-## Licença
+## License
 
-Consulte os arquivos `LICENSE` presentes nas seções, caso existam.
+Released under the [MIT License](./LICENSE).
